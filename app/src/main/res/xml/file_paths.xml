@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider paths configuration -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- External storage root -->
+    <external-path
+        name="external_files"
+        path="." />
+    
+    <!-- Internal app storage -->
+    <files-path
+        name="app_files"
+        path="." />
+    
+    <!-- Cache directory -->
+    <cache-path
+        name="cache"
+        path="." />
+</paths>
+
